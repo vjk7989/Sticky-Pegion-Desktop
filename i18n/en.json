@@ -1,0 +1,1502 @@
+{
+  "app.menus.contextMenu.copyEmailAddress": {
+    "defaultMessage": "Copy Email Address",
+    "description": ""
+  },
+  "app.menus.contextMenu.openInNewTab": {
+    "defaultMessage": "Open in new tab",
+    "description": ""
+  },
+  "app.menus.contextMenu.openInNewWindow": {
+    "defaultMessage": "Open in new window",
+    "description": ""
+  },
+  "app.navigationManager.invalidLinkDescription": {
+    "defaultMessage": "The link you clicked appears to be malformed and cannot be opened. Please check the URL for errors before trying again.",
+    "description": ""
+  },
+  "app.navigationManager.invalidLinkTitle": {
+    "defaultMessage": "Invalid Link",
+    "description": ""
+  },
+  "app.navigationManager.serverManagementDisabledDescription": {
+    "defaultMessage": "Your organization's settings don't allow adding new servers, so this link couldn't be opened. Contact your system administrator for more information.",
+    "description": ""
+  },
+  "app.navigationManager.serverManagementDisabledTitle": {
+    "defaultMessage": "Unable to add server",
+    "description": ""
+  },
+  "app.navigationManager.viewLimitReached": {
+    "defaultMessage": "View limit reached",
+    "description": ""
+  },
+  "app.navigationManager.viewLimitReached.description": {
+    "defaultMessage": "You have reached the maximum number of open windows and tabs for this server. Please close an existing window or tab, or adjust the view limit in the Settings modal.",
+    "description": ""
+  },
+  "callsWidgetWindow.cannotStartCall.message": {
+    "defaultMessage": "There is an in-progress call on another server that must be ended before joining a new call.",
+    "description": ""
+  },
+  "callsWidgetWindow.cannotStartCall.title": {
+    "defaultMessage": "Cannot Start Call",
+    "description": ""
+  },
+  "label.add": {
+    "defaultMessage": "Add",
+    "description": ""
+  },
+  "label.allow": {
+    "defaultMessage": "Allow",
+    "description": ""
+  },
+  "label.cancel": {
+    "defaultMessage": "Cancel",
+    "description": ""
+  },
+  "label.change": {
+    "defaultMessage": "Change",
+    "description": ""
+  },
+  "label.close": {
+    "defaultMessage": "Close",
+    "description": ""
+  },
+  "label.deny": {
+    "defaultMessage": "Deny",
+    "description": ""
+  },
+  "label.denyPermanently": {
+    "defaultMessage": "Deny Permanently",
+    "description": ""
+  },
+  "label.no": {
+    "defaultMessage": "No",
+    "description": ""
+  },
+  "label.ok": {
+    "defaultMessage": "OK",
+    "description": ""
+  },
+  "label.remove": {
+    "defaultMessage": "Remove",
+    "description": ""
+  },
+  "label.save": {
+    "defaultMessage": "Save",
+    "description": ""
+  },
+  "label.yes": {
+    "defaultMessage": "Yes",
+    "description": ""
+  },
+  "main.allowProtocolDialog.button.saveProtocolAsAllowed": {
+    "defaultMessage": "Yes, always allow {protocol}",
+    "description": ""
+  },
+  "main.allowProtocolDialog.detail": {
+    "defaultMessage": "The requested link is {URL}. Do you want to continue?",
+    "description": ""
+  },
+  "main.allowProtocolDialog.message": {
+    "defaultMessage": "{protocol} link requires an external application.",
+    "description": ""
+  },
+  "main.allowProtocolDialog.title": {
+    "defaultMessage": "Open external app?",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certError.button.cancelConnection": {
+    "defaultMessage": "Cancel Connection",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certError.button.moreDetails": {
+    "defaultMessage": "More Details",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certError.dialog.detail": {
+    "defaultMessage": "{extraDetail}origin: {origin}\nError: {error}",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certError.dialog.message": {
+    "defaultMessage": "There is a problem with the security certificate for this server or for embedded content in a message. Please contact your Mattermost admin or IT department to resolve this issue.",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certError.dialog.title": {
+    "defaultMessage": "Certificate Error",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certNotTrusted.button.cancelConnection": {
+    "defaultMessage": "Cancel Connection",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certNotTrusted.button.trustInsecureCertificate": {
+    "defaultMessage": "Trust Insecure Certificate",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certNotTrusted.dialog.message": {
+    "defaultMessage": "Certificate from \"{issuerName}\" is not trusted.",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.certNotTrusted.dialog.title": {
+    "defaultMessage": "Certificate Not Trusted",
+    "description": ""
+  },
+  "main.app.app.handleAppCertificateError.dialog.extraDetail": {
+    "defaultMessage": "Certificate is different from previous one.\n\n",
+    "description": ""
+  },
+  "main.app.initialize.downloadBox.allFiles": {
+    "defaultMessage": "All files",
+    "description": ""
+  },
+  "main.app.utils.clearAllData.cancel": {
+    "defaultMessage": "Cancel",
+    "description": ""
+  },
+  "main.app.utils.clearAllData.confirm": {
+    "defaultMessage": "Clear All Data",
+    "description": ""
+  },
+  "main.app.utils.clearAllData.message": {
+    "defaultMessage": "This action will erase all session, cache, cookie and storage data for all server. Performing this action will restart the application. Are you sure you want to clear all data?",
+    "description": ""
+  },
+  "main.app.utils.clearDataForServer.cancel": {
+    "defaultMessage": "Cancel",
+    "description": ""
+  },
+  "main.app.utils.clearDataForServer.confirm": {
+    "defaultMessage": "Clear Data",
+    "description": ""
+  },
+  "main.app.utils.clearDataForServer.message": {
+    "defaultMessage": "This action will erase all session, cache, cookie and storage data for the server \"{serverName}\". Are you sure you want to clear data for this server?",
+    "description": ""
+  },
+  "main.autoUpdater.noUpdate.detail": {
+    "defaultMessage": "You are using the latest version of the {appName} Desktop App (version {version}). You'll be notified when a new version is available to install.",
+    "description": ""
+  },
+  "main.autoUpdater.noUpdate.message": {
+    "defaultMessage": "You're up to date",
+    "description": ""
+  },
+  "main.badge.noUnreads": {
+    "defaultMessage": "You have no unread messages",
+    "description": ""
+  },
+  "main.badge.sessionExpired": {
+    "defaultMessage": "Session Expired: Please sign in to continue receiving notifications.",
+    "description": ""
+  },
+  "main.badge.unreadChannels": {
+    "defaultMessage": "You have unread channels",
+    "description": ""
+  },
+  "main.badge.unreadMentions": {
+    "defaultMessage": "You have unread mentions ({mentionCount})",
+    "description": ""
+  },
+  "main.CriticalErrorHandler.uncaughtException.button.reopen": {
+    "defaultMessage": "Reopen",
+    "description": ""
+  },
+  "main.CriticalErrorHandler.uncaughtException.button.showDetails": {
+    "defaultMessage": "Show Details",
+    "description": ""
+  },
+  "main.CriticalErrorHandler.uncaughtException.dialog.message": {
+    "defaultMessage": "The {appName} app quit unexpectedly. Click \"{showDetails}\" to learn more or \"{reopen}\" to open the application again.\n\nInternal error: {err}",
+    "description": ""
+  },
+  "main.CriticalErrorHandler.unresponsive.dialog.message": {
+    "defaultMessage": "The window is no longer responsive.\nDo you want to wait until the window becomes responsive again?",
+    "description": ""
+  },
+  "main.downloadsManager.resetDownloadsFolder": {
+    "defaultMessage": "Please reset the folder where files will download",
+    "description": ""
+  },
+  "main.downloadsManager.specifyDownloadsFolder": {
+    "defaultMessage": "Specify the folder where files will download",
+    "description": ""
+  },
+  "main.menus.app.edit": {
+    "defaultMessage": "&Edit",
+    "description": ""
+  },
+  "main.menus.app.edit.copy": {
+    "defaultMessage": "Copy",
+    "description": ""
+  },
+  "main.menus.app.edit.cut": {
+    "defaultMessage": "Cut",
+    "description": ""
+  },
+  "main.menus.app.edit.paste": {
+    "defaultMessage": "Paste",
+    "description": ""
+  },
+  "main.menus.app.edit.pasteAndMatchStyle": {
+    "defaultMessage": "Paste and Match Style",
+    "description": ""
+  },
+  "main.menus.app.edit.redo": {
+    "defaultMessage": "Redo",
+    "description": ""
+  },
+  "main.menus.app.edit.selectAll": {
+    "defaultMessage": "Select All",
+    "description": ""
+  },
+  "main.menus.app.edit.undo": {
+    "defaultMessage": "Undo",
+    "description": ""
+  },
+  "main.menus.app.file": {
+    "defaultMessage": "&File",
+    "description": ""
+  },
+  "main.menus.app.file.about": {
+    "defaultMessage": "About {appName}",
+    "description": ""
+  },
+  "main.menus.app.file.exit": {
+    "defaultMessage": "Exit",
+    "description": ""
+  },
+  "main.menus.app.file.hide": {
+    "defaultMessage": "Hide {appName}",
+    "description": ""
+  },
+  "main.menus.app.file.hideOthers": {
+    "defaultMessage": "Hide Others",
+    "description": ""
+  },
+  "main.menus.app.file.preferences": {
+    "defaultMessage": "Preferences...",
+    "description": ""
+  },
+  "main.menus.app.file.quit": {
+    "defaultMessage": "Quit {appName}",
+    "description": ""
+  },
+  "main.menus.app.file.settings": {
+    "defaultMessage": "Settings...",
+    "description": ""
+  },
+  "main.menus.app.file.signInToAnotherServer": {
+    "defaultMessage": "Sign in to Another Server",
+    "description": ""
+  },
+  "main.menus.app.file.unhide": {
+    "defaultMessage": "Show All",
+    "description": ""
+  },
+  "main.menus.app.help": {
+    "defaultMessage": "Hel&p",
+    "description": ""
+  },
+  "main.menus.app.help.academy": {
+    "defaultMessage": "Mattermost Academy",
+    "description": ""
+  },
+  "main.menus.app.help.checkForUpdates": {
+    "defaultMessage": "Check for Updates",
+    "description": ""
+  },
+  "main.menus.app.help.commitString": {
+    "defaultMessage": " commit: {hashVersion}",
+    "description": ""
+  },
+  "main.menus.app.help.reportProblem": {
+    "defaultMessage": "Report a problem",
+    "description": ""
+  },
+  "main.menus.app.help.RunDiagnostics": {
+    "defaultMessage": "Run diagnostics",
+    "description": ""
+  },
+  "main.menus.app.help.ShowLogs": {
+    "defaultMessage": "Show logs",
+    "description": ""
+  },
+  "main.menus.app.help.userGuide": {
+    "defaultMessage": "User guide",
+    "description": ""
+  },
+  "main.menus.app.help.versionString.desktop": {
+    "defaultMessage": "Desktop App Version {version}{commit}",
+    "description": ""
+  },
+  "main.menus.app.help.versionString.server": {
+    "defaultMessage": "Server Version {version}",
+    "description": ""
+  },
+  "main.menus.app.help.versionString.server.unavailable": {
+    "defaultMessage": "Unavailable",
+    "description": ""
+  },
+  "main.menus.app.history": {
+    "defaultMessage": "&History",
+    "description": ""
+  },
+  "main.menus.app.history.back": {
+    "defaultMessage": "Back",
+    "description": ""
+  },
+  "main.menus.app.history.forward": {
+    "defaultMessage": "Forward",
+    "description": ""
+  },
+  "main.menus.app.view": {
+    "defaultMessage": "&View",
+    "description": ""
+  },
+  "main.menus.app.view.actualSize": {
+    "defaultMessage": "Actual Size",
+    "description": ""
+  },
+  "main.menus.app.view.clearAllData": {
+    "defaultMessage": "Clear All Data",
+    "description": ""
+  },
+  "main.menus.app.view.clearCacheAndReload": {
+    "defaultMessage": "Clear Cache and Reload",
+    "description": ""
+  },
+  "main.menus.app.view.clearDataForServer": {
+    "defaultMessage": "Clear Data for Current Server",
+    "description": ""
+  },
+  "main.menus.app.view.developerModeBrowserOnly": {
+    "defaultMessage": "Browser Only Mode",
+    "description": ""
+  },
+  "main.menus.app.view.developerModeDisableContextMenu": {
+    "defaultMessage": "Disable Context Menu",
+    "description": ""
+  },
+  "main.menus.app.view.developerModeDisableDevTools": {
+    "defaultMessage": "Disable React/Redux Dev Tools",
+    "description": ""
+  },
+  "main.menus.app.view.developerModeDisableNotificationStorage": {
+    "defaultMessage": "Disable Notification Storage",
+    "description": ""
+  },
+  "main.menus.app.view.developerModeDisableUserActivityMonitor": {
+    "defaultMessage": "Disable User Activity Monitor",
+    "description": ""
+  },
+  "main.menus.app.view.devToolsCurrentCallWidget": {
+    "defaultMessage": "Developer Tools for Call Widget",
+    "description": ""
+  },
+  "main.menus.app.view.devToolsCurrentCallWidgetPopout": {
+    "defaultMessage": "Developer Tools for Call Widget Popout",
+    "description": ""
+  },
+  "main.menus.app.view.devToolsCurrentTab": {
+    "defaultMessage": "Developer Tools for Current Tab",
+    "description": ""
+  },
+  "main.menus.app.view.devToolsMainWindow": {
+    "defaultMessage": "Developer Tools for Main Window",
+    "description": ""
+  },
+  "main.menus.app.view.devToolsSubMenu": {
+    "defaultMessage": "Developer Tools",
+    "description": ""
+  },
+  "main.menus.app.view.downloads": {
+    "defaultMessage": "Downloads",
+    "description": ""
+  },
+  "main.menus.app.view.find": {
+    "defaultMessage": "Find..",
+    "description": ""
+  },
+  "main.menus.app.view.fullscreen": {
+    "defaultMessage": "Toggle Full Screen",
+    "description": ""
+  },
+  "main.menus.app.view.reload": {
+    "defaultMessage": "Reload",
+    "description": ""
+  },
+  "main.menus.app.view.toggleDarkMode": {
+    "defaultMessage": "Toggle Dark Mode",
+    "description": ""
+  },
+  "main.menus.app.view.zoomIn": {
+    "defaultMessage": "Zoom In",
+    "description": ""
+  },
+  "main.menus.app.view.zoomOut": {
+    "defaultMessage": "Zoom Out",
+    "description": ""
+  },
+  "main.menus.app.window": {
+    "defaultMessage": "&Window",
+    "description": ""
+  },
+  "main.menus.app.window.bringAllToFront": {
+    "defaultMessage": "Bring All to Front",
+    "description": ""
+  },
+  "main.menus.app.window.closeTab": {
+    "defaultMessage": "Close Tab",
+    "description": ""
+  },
+  "main.menus.app.window.closeWindow": {
+    "defaultMessage": "Close Window",
+    "description": ""
+  },
+  "main.menus.app.window.minimize": {
+    "defaultMessage": "Minimize",
+    "description": ""
+  },
+  "main.menus.app.window.newTab": {
+    "defaultMessage": "New Tab",
+    "description": ""
+  },
+  "main.menus.app.window.newWindow": {
+    "defaultMessage": "New Window",
+    "description": ""
+  },
+  "main.menus.app.window.selectNextTab": {
+    "defaultMessage": "Select Next Tab",
+    "description": ""
+  },
+  "main.menus.app.window.selectPreviousTab": {
+    "defaultMessage": "Select Previous Tab",
+    "description": ""
+  },
+  "main.menus.app.window.showServers": {
+    "defaultMessage": "Show Servers",
+    "description": ""
+  },
+  "main.menus.app.window.zoom": {
+    "defaultMessage": "Zoom",
+    "description": ""
+  },
+  "main.menus.popoutMenu.closeTab": {
+    "defaultMessage": "Close tab",
+    "description": ""
+  },
+  "main.menus.popoutMenu.closeWindow": {
+    "defaultMessage": "Close window",
+    "description": ""
+  },
+  "main.menus.popoutMenu.copyLink": {
+    "defaultMessage": "Copy Link",
+    "description": ""
+  },
+  "main.menus.popoutMenu.developerTools": {
+    "defaultMessage": "Developer Tools",
+    "description": ""
+  },
+  "main.menus.popoutMenu.developerToolsApplicationWrapper": {
+    "defaultMessage": "Developer Tools for Application Wrapper",
+    "description": ""
+  },
+  "main.menus.popoutMenu.developerToolsCurrentView": {
+    "defaultMessage": "Developer Tools for Current View",
+    "description": ""
+  },
+  "main.menus.popoutMenu.moveToMainWindow": {
+    "defaultMessage": "Move to main window",
+    "description": ""
+  },
+  "main.menus.popoutMenu.moveToNewWindow": {
+    "defaultMessage": "Move to new window",
+    "description": ""
+  },
+  "main.menus.popoutMenu.title": {
+    "defaultMessage": "Popout Menu",
+    "description": ""
+  },
+  "main.menus.tray.preferences": {
+    "defaultMessage": "Preferences...",
+    "description": ""
+  },
+  "main.menus.tray.settings": {
+    "defaultMessage": "Settings...",
+    "description": ""
+  },
+  "main.notifications.download.complete.body": {
+    "defaultMessage": "Download Complete \n {fileName}",
+    "description": ""
+  },
+  "main.notifications.download.complete.title": {
+    "defaultMessage": "Download Complete",
+    "description": ""
+  },
+  "main.notifications.mention.title": {
+    "defaultMessage": "Someone mentioned you",
+    "description": ""
+  },
+  "main.notifications.serverModal.body": {
+    "defaultMessage": "Switch to this server to respond.",
+    "description": ""
+  },
+  "main.notifications.serverModal.title": {
+    "defaultMessage": "{serverName} needs your attention",
+    "description": ""
+  },
+  "main.notifications.upgrade.newVersion.body": {
+    "defaultMessage": "A new version is available for you to download now.",
+    "description": ""
+  },
+  "main.notifications.upgrade.newVersion.title": {
+    "defaultMessage": "New desktop version available",
+    "description": ""
+  },
+  "main.notifications.upgrade.readyToInstall.body": {
+    "defaultMessage": "A new desktop version is ready to install now.",
+    "description": ""
+  },
+  "main.notifications.upgrade.readyToInstall.title": {
+    "defaultMessage": "Click to restart and install update",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.detail.display-capture": {
+    "defaultMessage": "{appName} will use this permission to share your screen for calls. You can always change this later in your computer's settings.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.detail.geolocation": {
+    "defaultMessage": "{appName} will use the location for setting up your timezone. You can always change this later in your computer's settings.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.detail.media": {
+    "defaultMessage": "{appName} will use the microphone and camera for calls and voice messages. You can always change this later in your computer's settings.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.detail.notifications": {
+    "defaultMessage": "{appName} will send you notifications for messages and calls. You can configure your notification preferences in Settings.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.detail.openExternal": {
+    "defaultMessage": "{appName} will open the requested link in an external application. If you do not trust this link, or do not recognize it, click Deny. You can always change this later in your computer's settings.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.message.display-capture": {
+    "defaultMessage": "{appName} ({url}) would like to be able to view your screen.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.message.geolocation": {
+    "defaultMessage": "{appName} ({url}) would like to access your location.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.message.media": {
+    "defaultMessage": "{appName} ({url}) would like to access the microphone and camera.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.message.notifications": {
+    "defaultMessage": "{appName} ({url}) would like to send you notifications.",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.message.openExternal": {
+    "defaultMessage": "{appName} ({url}) would like permission to open the following URL: {externalURL}",
+    "description": ""
+  },
+  "main.permissionsManager.checkPermission.dialog.title": {
+    "defaultMessage": "Permission Requested",
+    "description": ""
+  },
+  "main.tray.tray.expired": {
+    "defaultMessage": "Session Expired: Please sign in to continue receiving notifications.",
+    "description": ""
+  },
+  "main.tray.tray.mention": {
+    "defaultMessage": "You have been mentioned",
+    "description": ""
+  },
+  "main.tray.tray.unread": {
+    "defaultMessage": "You have unread channels",
+    "description": ""
+  },
+  "main.webContentEvents.invalidLinkDescription": {
+    "defaultMessage": "The link you clicked appears to be malformed and cannot be opened. Please check the URL for errors before trying again.",
+    "description": ""
+  },
+  "main.webContentEvents.invalidLinkTitle": {
+    "defaultMessage": "Invalid Link",
+    "description": ""
+  },
+  "main.windows.mainWindow.closeApp.dialog.checkboxLabel": {
+    "defaultMessage": "Don't ask again",
+    "description": ""
+  },
+  "main.windows.mainWindow.closeApp.dialog.detail": {
+    "defaultMessage": "You will no longer receive notifications for messages. If you want to leave {appName} running in the system tray, you can enable this in Settings.",
+    "description": ""
+  },
+  "main.windows.mainWindow.closeApp.dialog.message": {
+    "defaultMessage": "Are you sure you want to quit?",
+    "description": ""
+  },
+  "main.windows.mainWindow.closeApp.dialog.title": {
+    "defaultMessage": "Close Application",
+    "description": ""
+  },
+  "main.windows.mainWindow.minimizeToTray.dialog.checkboxLabel": {
+    "defaultMessage": "Don't show again",
+    "description": ""
+  },
+  "main.windows.mainWindow.minimizeToTray.dialog.message": {
+    "defaultMessage": "{appName} will continue to run in the system tray. This can be disabled in Settings.",
+    "description": ""
+  },
+  "main.windows.mainWindow.minimizeToTray.dialog.title": {
+    "defaultMessage": "Minimize to Tray",
+    "description": ""
+  },
+  "modal.cancel": {
+    "defaultMessage": "Cancel",
+    "description": ""
+  },
+  "modal.confirm": {
+    "defaultMessage": "Confirm",
+    "description": ""
+  },
+  "renderer.components.configureServer.cardtitle": {
+    "defaultMessage": "Enter your server details",
+    "description": ""
+  },
+  "renderer.components.configureServer.connect.default": {
+    "defaultMessage": "Connect",
+    "description": ""
+  },
+  "renderer.components.configureServer.connect.saving": {
+    "defaultMessage": "Connecting…",
+    "description": ""
+  },
+  "renderer.components.configureServer.error.basicAuthRequired": {
+    "defaultMessage": "This server requires basic authentication. You will be prompted to enter your username and password when you connect to the server.",
+    "description": ""
+  },
+  "renderer.components.configureServer.error.clientCertRequired": {
+    "defaultMessage": "This server requires that you select a certificate. You will be prompted to select a certificate when you connect to the server.",
+    "description": ""
+  },
+  "renderer.components.configureServer.error.preAuthRequired": {
+    "defaultMessage": "This server requires an authentication secret. You will be prompted to enter it when you connect to the server.",
+    "description": ""
+  },
+  "renderer.components.configureServer.name.info": {
+    "defaultMessage": "The name that will be displayed in your server list",
+    "description": ""
+  },
+  "renderer.components.configureServer.name.placeholder": {
+    "defaultMessage": "Server display name",
+    "description": ""
+  },
+  "renderer.components.configureServer.subtitle": {
+    "defaultMessage": "A server is your team's communication hub accessed using a unique URL",
+    "description": ""
+  },
+  "renderer.components.configureServer.title": {
+    "defaultMessage": "Connect to your server",
+    "description": ""
+  },
+  "renderer.components.configureServer.url.info": {
+    "defaultMessage": "The URL of your Mattermost server",
+    "description": ""
+  },
+  "renderer.components.configureServer.url.insecure": {
+    "defaultMessage": "Your server URL is potentially insecure. For best results, use a URL with the HTTPS protocol.",
+    "description": ""
+  },
+  "renderer.components.configureServer.url.notMattermost": {
+    "defaultMessage": "The server URL provided does not appear to point to a valid Mattermost server. Please verify the URL and check your connection.",
+    "description": ""
+  },
+  "renderer.components.configureServer.url.ok": {
+    "defaultMessage": "Server URL is valid. Server version: {serverVersion}",
+    "description": ""
+  },
+  "renderer.components.configureServer.url.placeholder": {
+    "defaultMessage": "Server URL",
+    "description": ""
+  },
+  "renderer.components.configureServer.url.urlNotMatched": {
+    "defaultMessage": "The server URL provided does not match the configured Site URL on your Mattermost server. Server version: {serverVersion}",
+    "description": ""
+  },
+  "renderer.components.configureServer.url.urlUpdated": {
+    "defaultMessage": "The server URL provided has been updated to match the configured Site URL on your Mattermost server. Server version: {serverVersion}",
+    "description": ""
+  },
+  "renderer.components.configureServer.url.validating": {
+    "defaultMessage": "Validating...",
+    "description": ""
+  },
+  "renderer.components.developerModeIndicator.tooltip": {
+    "defaultMessage": "Developer mode is enabled. You should only have this enabled if a Mattermost developer has instructed you to.",
+    "description": ""
+  },
+  "renderer.components.errorView.cannotConnectToThisServer": {
+    "defaultMessage": "Couldn't connect to this server",
+    "description": ""
+  },
+  "renderer.components.errorView.contactAdmin": {
+    "defaultMessage": "If the issue persists, please contact your admin.",
+    "description": ""
+  },
+  "renderer.components.errorView.contactAdminUpgrade": {
+    "defaultMessage": "If the issue persists, contact your {appName} Administrator or IT department to upgrade this {appName} Server.",
+    "description": ""
+  },
+  "renderer.components.errorView.havingTroubleConnecting": {
+    "defaultMessage": "We're having trouble connecting to this {appName} server. We'll keep trying to establish a connection.",
+    "description": ""
+  },
+  "renderer.components.errorView.incompatibleServerVersion": {
+    "defaultMessage": "Incompatible server version",
+    "description": ""
+  },
+  "renderer.components.errorView.serverVersionIsIncompatible": {
+    "defaultMessage": "The {appName} Server you are accessing is incompatible with this version of the {appName} Desktop App. To connect to this server, please try the following:",
+    "description": ""
+  },
+  "renderer.components.errorView.troubleshooting.clearCacheAndReload": {
+    "defaultMessage": "Try to <link>clear the cache and reload</link>. This may fix the issue.",
+    "description": ""
+  },
+  "renderer.components.errorView.troubleshooting.downgradeApp": {
+    "defaultMessage": "<link>Downgrade your {appName} Desktop App</link> to version v5.10 or earlier.",
+    "description": ""
+  },
+  "renderer.components.errorView.troubleshooting.ensureComputerIsConnected": {
+    "defaultMessage": "Ensure your computer is connected to your network.",
+    "description": ""
+  },
+  "renderer.components.errorView.troubleshooting.urlIsCorrect.appNameIsCorrect": {
+    "defaultMessage": "Verify that the URL <link>{url}</link> is correct.",
+    "description": ""
+  },
+  "renderer.components.errorView.troubleshooting.webContentsView.canReachFromBrowserWindow": {
+    "defaultMessage": "Try opening <link>{url}</link> in a browser window.",
+    "description": ""
+  },
+  "renderer.components.errorView.tryTheseSteps": {
+    "defaultMessage": "Please try the following steps if this issue persists:",
+    "description": ""
+  },
+  "renderer.components.input.required": {
+    "defaultMessage": "This field is required",
+    "description": ""
+  },
+  "renderer.components.mainPage.contextMenu.ariaLabel": {
+    "defaultMessage": "Context menu",
+    "description": ""
+  },
+  "renderer.components.newServerModal.error.nameRequired": {
+    "defaultMessage": "Name is required.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.error.serverUrlExists": {
+    "defaultMessage": "A server with the same URL already exists.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.error.urlIncorrectFormatting": {
+    "defaultMessage": "URL is not formatted correctly.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.error.urlRequired": {
+    "defaultMessage": "URL is required.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.geolocation": {
+    "defaultMessage": "Location",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.microphoneAndCamera": {
+    "defaultMessage": "Microphone and Camera",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.microphoneAndCamera.windowsCameraPermissions": {
+    "defaultMessage": "Camera is disabled in Windows Settings. Click <link>here</link> to open the Camera Settings.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.microphoneAndCamera.windowsMicrophoneaPermissions": {
+    "defaultMessage": "Microphone is disabled in Windows Settings. Click <link>here</link> to open the Microphone Settings.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.notifications": {
+    "defaultMessage": "Notifications",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.notifications.mac": {
+    "defaultMessage": "You may also need to enable notifications in macOS for Mattermost. Click <link>here</link> to open the System Preferences.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.notifications.windows": {
+    "defaultMessage": "You may also need to enable notifications in Windows for Mattermost. Click <link>here</link> to open the Notification Settings.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.screenShare": {
+    "defaultMessage": "Screen Share",
+    "description": ""
+  },
+  "renderer.components.newServerModal.permissions.title": {
+    "defaultMessage": "Permissions",
+    "description": ""
+  },
+  "renderer.components.newServerModal.secureSecret.error": {
+    "defaultMessage": "The provided authentication secret is incorrect.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.secureSecret.info": {
+    "defaultMessage": "The authentication secret shared by the administrator.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.serverDisplayName": {
+    "defaultMessage": "Server Display Name",
+    "description": ""
+  },
+  "renderer.components.newServerModal.serverDisplayName.description": {
+    "defaultMessage": "The name of the server displayed on your desktop app tab bar.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.serverURL": {
+    "defaultMessage": "Server URL",
+    "description": ""
+  },
+  "renderer.components.newServerModal.serverURL.description": {
+    "defaultMessage": "The URL of your Mattermost server. Must start with http:// or https://.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.success.ok": {
+    "defaultMessage": "Server URL is valid. Server version: {serverVersion}",
+    "description": ""
+  },
+  "renderer.components.newServerModal.title.add": {
+    "defaultMessage": "Add Server",
+    "description": ""
+  },
+  "renderer.components.newServerModal.title.edit": {
+    "defaultMessage": "Edit Server",
+    "description": ""
+  },
+  "renderer.components.newServerModal.validating": {
+    "defaultMessage": "Validating...",
+    "description": ""
+  },
+  "renderer.components.newServerModal.warning.insecure": {
+    "defaultMessage": "Your server URL is potentially insecure. For best results, use a URL with the HTTPS protocol.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.warning.notMattermost": {
+    "defaultMessage": "The server URL provided does not appear to point to a valid Mattermost server. Please verify the URL and check your connection.",
+    "description": ""
+  },
+  "renderer.components.newServerModal.warning.urlNotMatched": {
+    "defaultMessage": "The server URL does not match the configured Site URL on your Mattermost server. Server version: {serverVersion}",
+    "description": ""
+  },
+  "renderer.components.newServerModal.warning.urlUpdated": {
+    "defaultMessage": "The server URL provided has been updated to match the configured Site URL on your Mattermost server. Server version: {serverVersion}",
+    "description": ""
+  },
+  "renderer.components.removeServerModal.body": {
+    "defaultMessage": "This will remove the server from your Desktop App but will not delete any of its data - you can add the server back at any time.",
+    "description": ""
+  },
+  "renderer.components.removeServerModal.confirm": {
+    "defaultMessage": "Are you sure you wish to remove the server?",
+    "description": ""
+  },
+  "renderer.components.removeServerModal.title": {
+    "defaultMessage": "Remove Server",
+    "description": ""
+  },
+  "renderer.components.saveButton.save": {
+    "defaultMessage": "Save",
+    "description": ""
+  },
+  "renderer.components.saveButton.saving": {
+    "defaultMessage": "Saving",
+    "description": ""
+  },
+  "renderer.components.serverDropdownButton.noServersConfigured": {
+    "defaultMessage": "No servers configured",
+    "description": ""
+  },
+  "renderer.components.settingsPage.advanced": {
+    "defaultMessage": "Advanced",
+    "description": ""
+  },
+  "renderer.components.settingsPage.afterRestart": {
+    "defaultMessage": "Setting takes effect after restarting the app.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.appLanguage": {
+    "defaultMessage": "App Language",
+    "description": ""
+  },
+  "renderer.components.settingsPage.appLanguage.description": {
+    "defaultMessage": "The language that the Desktop App will use for menu items and popups. Still in beta, some languages will be missing translation strings.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.appLanguage.placeholder": {
+    "defaultMessage": "Use system default",
+    "description": ""
+  },
+  "renderer.components.settingsPage.bounceIcon.never": {
+    "defaultMessage": "Never",
+    "description": ""
+  },
+  "renderer.components.settingsPage.bounceIcon.once": {
+    "defaultMessage": "Once",
+    "description": ""
+  },
+  "renderer.components.settingsPage.bounceIcon.untilOpenApp": {
+    "defaultMessage": "Until I open the app",
+    "description": ""
+  },
+  "renderer.components.settingsPage.bounceIconType": {
+    "defaultMessage": "Bounce the Dock icon...",
+    "description": ""
+  },
+  "renderer.components.settingsPage.changesSaved": {
+    "defaultMessage": "Changes saved",
+    "description": ""
+  },
+  "renderer.components.settingsPage.checkSpelling": {
+    "defaultMessage": "Check spelling",
+    "description": ""
+  },
+  "renderer.components.settingsPage.checkSpelling.description": {
+    "defaultMessage": "Highlight misspelled words in your messages based on your system language or language preference.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.checkSpelling.editSpellcheckUrl": {
+    "defaultMessage": "Use an alternative dictionary URL",
+    "description": ""
+  },
+  "renderer.components.settingsPage.checkSpelling.preferredLanguages": {
+    "defaultMessage": "Select preferred language(s)",
+    "description": ""
+  },
+  "renderer.components.settingsPage.checkSpelling.specifyURL": {
+    "defaultMessage": "Specify the url where dictionary definitions can be retrieved",
+    "description": ""
+  },
+  "renderer.components.settingsPage.downloadLocation": {
+    "defaultMessage": "Download Location",
+    "description": ""
+  },
+  "renderer.components.settingsPage.downloadLocation.description": {
+    "defaultMessage": "Specify the folder where files will download.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableHardwareAcceleration": {
+    "defaultMessage": "Use GPU hardware acceleration",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableHardwareAcceleration.description": {
+    "defaultMessage": "If enabled, {appName} UI is rendered more efficiently but can lead to decreased stability for some systems.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableMetrics": {
+    "defaultMessage": "Send anonymous usage data to your configured servers",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableMetrics.description": {
+    "defaultMessage": "Sends usage data about the application and its performance to your configured servers that accept it.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableSentry": {
+    "defaultMessage": "Send error reports to help improve the app",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableSentry.description": {
+    "defaultMessage": "If enabled, error reports and crash information will be sent to help identify and fix issues in the application. Setting takes effect after restarting the app.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableSessionAttributes": {
+    "defaultMessage": "Enable session attributes",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableSessionAttributes.attribute": {
+    "defaultMessage": "Attribute",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableSessionAttributes.currentValue": {
+    "defaultMessage": "Current Value",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableSessionAttributes.description": {
+    "defaultMessage": "Sends device and network information to your configured servers for use in permission policies. Some resources may be inaccessible if this setting is disabled.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.enableSessionAttributes.notAvailable": {
+    "defaultMessage": "Not available",
+    "description": ""
+  },
+  "renderer.components.settingsPage.flashWindow": {
+    "defaultMessage": "Flash taskbar icon when a new message is received",
+    "description": ""
+  },
+  "renderer.components.settingsPage.flashWindow.description": {
+    "defaultMessage": "If enabled, the taskbar icon will flash for a few seconds when a new message is received.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.flashWindow.description.linuxFunctionality": {
+    "defaultMessage": "This functionality may not work with all Linux window managers.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.flashWindow.description.note": {
+    "defaultMessage": "NOTE: ",
+    "description": ""
+  },
+  "renderer.components.settingsPage.fullscreen": {
+    "defaultMessage": "Open app in full screen",
+    "description": ""
+  },
+  "renderer.components.settingsPage.fullscreen.description": {
+    "defaultMessage": "If enabled, the {appName} application will always open in full screen",
+    "description": ""
+  },
+  "renderer.components.settingsPage.general": {
+    "defaultMessage": "General",
+    "description": ""
+  },
+  "renderer.components.settingsPage.header": {
+    "defaultMessage": "Desktop App Settings",
+    "description": ""
+  },
+  "renderer.components.settingsPage.language": {
+    "defaultMessage": "Language",
+    "description": ""
+  },
+  "renderer.components.settingsPage.launchAppMinimized": {
+    "defaultMessage": "Launch app minimized",
+    "description": ""
+  },
+  "renderer.components.settingsPage.launchAppMinimized.description": {
+    "defaultMessage": "If enabled, the app will start in system tray, and will not show the window on launch.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.loggingLevel": {
+    "defaultMessage": "Logging level",
+    "description": ""
+  },
+  "renderer.components.settingsPage.loggingLevel.description": {
+    "defaultMessage": "Logging is helpful for developers and support to isolate issues you may be encountering with the desktop app.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.loggingLevel.level.debug": {
+    "defaultMessage": "Debug (debug)",
+    "description": ""
+  },
+  "renderer.components.settingsPage.loggingLevel.level.error": {
+    "defaultMessage": "Errors (error)",
+    "description": ""
+  },
+  "renderer.components.settingsPage.loggingLevel.level.info": {
+    "defaultMessage": "Info (info)",
+    "description": ""
+  },
+  "renderer.components.settingsPage.loggingLevel.level.silly": {
+    "defaultMessage": "Finest (silly)",
+    "description": ""
+  },
+  "renderer.components.settingsPage.loggingLevel.level.verbose": {
+    "defaultMessage": "Verbose (verbose)",
+    "description": ""
+  },
+  "renderer.components.settingsPage.loggingLevel.level.warn": {
+    "defaultMessage": "Errors and Warnings (warn)",
+    "description": ""
+  },
+  "renderer.components.settingsPage.minimizeToTray": {
+    "defaultMessage": "Leave app running in notification area when application window is closed",
+    "description": ""
+  },
+  "renderer.components.settingsPage.minimizeToTray.description": {
+    "defaultMessage": "If enabled, the app stays running in the notification area after app window is closed.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.notifications": {
+    "defaultMessage": "Notifications",
+    "description": ""
+  },
+  "renderer.components.settingsPage.saving": {
+    "defaultMessage": "Saving...",
+    "description": ""
+  },
+  "renderer.components.settingsPage.servers": {
+    "defaultMessage": "Servers",
+    "description": ""
+  },
+  "renderer.components.settingsPage.serverSetting.addAServer": {
+    "defaultMessage": "Add a server",
+    "description": ""
+  },
+  "renderer.components.settingsPage.serverSetting.noServers": {
+    "defaultMessage": "No servers added",
+    "description": ""
+  },
+  "renderer.components.settingsPage.serverSetting.noServers.description": {
+    "defaultMessage": "Add a server to connect to your team's communication hub",
+    "description": ""
+  },
+  "renderer.components.settingsPage.serverSetting.title": {
+    "defaultMessage": "Servers",
+    "description": ""
+  },
+  "renderer.components.settingsPage.showUnreadBadge.description.dock": {
+    "defaultMessage": "Regardless of this setting, mentions are always indicated with a red badge and item count on the Dock icon.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.showUnreadBadge.description.taskbar": {
+    "defaultMessage": "Regardless of this setting, mentions are always indicated with a red badge and item count on the taskbar icon.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.showUnreadBadge.dock": {
+    "defaultMessage": "Show red badge on Dock icon to indicate unread messages",
+    "description": ""
+  },
+  "renderer.components.settingsPage.showUnreadBadge.heading": {
+    "defaultMessage": "Unread Badge",
+    "description": ""
+  },
+  "renderer.components.settingsPage.showUnreadBadge.taskbar": {
+    "defaultMessage": "Show red badge on taskbar icon to indicate unread messages",
+    "description": ""
+  },
+  "renderer.components.settingsPage.spellChecker": {
+    "defaultMessage": "Spell Checker",
+    "description": ""
+  },
+  "renderer.components.settingsPage.spellCheckerSetting.language": {
+    "defaultMessage": "Spell Checker Languages",
+    "description": ""
+  },
+  "renderer.components.settingsPage.startAppOnLogin": {
+    "defaultMessage": "Start app on login",
+    "description": ""
+  },
+  "renderer.components.settingsPage.startAppOnLogin.description": {
+    "defaultMessage": "If enabled, the app starts automatically when you log in to your machine.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.themeSyncing": {
+    "defaultMessage": "Synchronize Desktop App theme with server",
+    "description": ""
+  },
+  "renderer.components.settingsPage.themeSyncing.description": {
+    "defaultMessage": "If enabled, the Desktop App theme will be synchronized with the server theme. For older server versions, a refresh of the server may be required to update the theme.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.trayIcon.color": {
+    "defaultMessage": "Icon color: ",
+    "description": ""
+  },
+  "renderer.components.settingsPage.trayIcon.show": {
+    "defaultMessage": "Show icon in the notification area",
+    "description": ""
+  },
+  "renderer.components.settingsPage.trayIcon.theme.dark": {
+    "defaultMessage": "Dark",
+    "description": ""
+  },
+  "renderer.components.settingsPage.trayIcon.theme.light": {
+    "defaultMessage": "Light",
+    "description": ""
+  },
+  "renderer.components.settingsPage.trayIcon.theme.systemDefault": {
+    "defaultMessage": "Use system default",
+    "description": ""
+  },
+  "renderer.components.settingsPage.updates.automatic": {
+    "defaultMessage": "Automatically check for updates",
+    "description": ""
+  },
+  "renderer.components.settingsPage.updates.automatic.newDescription": {
+    "defaultMessage": "If enabled, you will be automatically notified when a new update is available.",
+    "description": ""
+  },
+  "renderer.components.settingsPage.updates.checkNow": {
+    "defaultMessage": "Check for Updates Now",
+    "description": ""
+  },
+  "renderer.components.settingsPage.useNativeTitleBar": {
+    "defaultMessage": "Use native title bar",
+    "description": ""
+  },
+  "renderer.components.settingsPage.useNativeTitleBar.description": {
+    "defaultMessage": "If enabled, the app will use the native title bar",
+    "description": ""
+  },
+  "renderer.components.settingsPage.viewLimit": {
+    "defaultMessage": "Maximum number of open views",
+    "description": ""
+  },
+  "renderer.components.settingsPage.viewLimit.description": {
+    "defaultMessage": "The maximum number of tabs and windows combined that can be open simultaneously in the application per server. Set to blank for no limit.",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.algorithm": {
+    "defaultMessage": "Algorithm",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.commonName": {
+    "defaultMessage": "Common Name",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.issuerName": {
+    "defaultMessage": "Issuer Name",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.notValidAfter": {
+    "defaultMessage": "Not Valid After",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.notValidBefore": {
+    "defaultMessage": "Not Valid Before",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.publicKeyInfo": {
+    "defaultMessage": "Public Key Info",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.serialNumber": {
+    "defaultMessage": "Serial Number",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.subjectName": {
+    "defaultMessage": "Subject Name",
+    "description": ""
+  },
+  "renderer.components.showCertificateModal.title": {
+    "defaultMessage": "Certificate information",
+    "description": ""
+  },
+  "renderer.components.tabBar.newTab.tooltip": {
+    "defaultMessage": "New tab",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.button.getStarted": {
+    "defaultMessage": "Get started",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.slides.calls.subtitle": {
+    "defaultMessage": "Seamlessly move from chat to audio calls and screen sharing without switching tools or losing context.",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.slides.calls.title": {
+    "defaultMessage": "Start secure calls instantly",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.slides.collaborate.subtitle": {
+    "defaultMessage": "Coordinate across teams with persistent mission channels, secure file sharing, and automated workflows.",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.slides.collaborate.title": {
+    "defaultMessage": "Collaborate in real time",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.slides.integrate.subtitle": {
+    "defaultMessage": "Centralize data feeds, automate alerts, and integrate custom tooling directly into your operational hub.",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.slides.integrate.title": {
+    "defaultMessage": "Integrate with your systems",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.slides.welcome.subtitle": {
+    "defaultMessage": "Mattermost is a sovereign collaboration platform built for operational environments and uncompromising security.",
+    "description": ""
+  },
+  "renderer.components.welcomeScreen.slides.welcome.title": {
+    "defaultMessage": "Welcome",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.ClearAll": {
+    "defaultMessage": "Clear All",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Downloads": {
+    "defaultMessage": "Downloads",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.remaining": {
+    "defaultMessage": "remaining",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.ANewVersionIsAvailableToInstall": {
+    "defaultMessage": "{appName} Desktop App version {version} is available to install.",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.DownloadManually": {
+    "defaultMessage": "Download installer",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.DownloadUpdate": {
+    "defaultMessage": "Download update",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.MattermostVersionX": {
+    "defaultMessage": "{appName} version {version}",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.NewDesktopVersionAvailable": {
+    "defaultMessage": "New version available",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.OpenMacAppStore": {
+    "defaultMessage": "Open Mac App Store",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.OpenWindowsStore": {
+    "defaultMessage": "Open Windows Store",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.SkipThisVersion": {
+    "defaultMessage": "Skip this version",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.ViewChangelog": {
+    "defaultMessage": "View changelog",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.ViewDownloadOptions": {
+    "defaultMessage": "View download options",
+    "description": ""
+  },
+  "renderer.downloadsDropdown.Update.ViewInstallGuide": {
+    "defaultMessage": "View install guide",
+    "description": ""
+  },
+  "renderer.downloadsDropdownMenu.CancelDownload": {
+    "defaultMessage": "Cancel Download",
+    "description": ""
+  },
+  "renderer.downloadsDropdownMenu.Clear": {
+    "defaultMessage": "Clear",
+    "description": ""
+  },
+  "renderer.downloadsDropdownMenu.Open": {
+    "defaultMessage": "Open",
+    "description": ""
+  },
+  "renderer.downloadsDropdownMenu.ShowInFileExplorer": {
+    "defaultMessage": "Show in File Explorer",
+    "description": ""
+  },
+  "renderer.downloadsDropdownMenu.ShowInFileManager": {
+    "defaultMessage": "Show in File Manager",
+    "description": ""
+  },
+  "renderer.downloadsDropdownMenu.ShowInFinder": {
+    "defaultMessage": "Show in Finder",
+    "description": ""
+  },
+  "renderer.downloadsDropdownMenu.ShowInFolder": {
+    "defaultMessage": "Show in Folder",
+    "description": ""
+  },
+  "renderer.dropdown.addAServer": {
+    "defaultMessage": "Add a server",
+    "description": ""
+  },
+  "renderer.dropdown.servers": {
+    "defaultMessage": "Servers",
+    "description": ""
+  },
+  "renderer.modals.certificate.certificateModal.certInfoButton": {
+    "defaultMessage": "Certificate Information",
+    "description": ""
+  },
+  "renderer.modals.certificate.certificateModal.issuer": {
+    "defaultMessage": "Issuer",
+    "description": ""
+  },
+  "renderer.modals.certificate.certificateModal.noCertsAvailable": {
+    "defaultMessage": "No certificates available",
+    "description": ""
+  },
+  "renderer.modals.certificate.certificateModal.serial": {
+    "defaultMessage": "Serial",
+    "description": ""
+  },
+  "renderer.modals.certificate.certificateModal.subject": {
+    "defaultMessage": "Subject",
+    "description": ""
+  },
+  "renderer.modals.certificate.certificateModal.subtitle": {
+    "defaultMessage": "Select a certificate to authenticate yourself to {url}",
+    "description": ""
+  },
+  "renderer.modals.certificate.certificateModal.title": {
+    "defaultMessage": "Select a certificate",
+    "description": ""
+  },
+  "renderer.modals.login.loginModal.password": {
+    "defaultMessage": "Password",
+    "description": ""
+  },
+  "renderer.modals.login.loginModal.username": {
+    "defaultMessage": "User Name",
+    "description": ""
+  },
+  "renderer.modals.preAuth.message": {
+    "defaultMessage": "The server at {url} requires additional authentication before you can proceed.",
+    "description": ""
+  },
+  "renderer.modals.preAuth.proxyMessage": {
+    "defaultMessage": "The proxy at {url} requires additional authentication before you can proceed.",
+    "description": ""
+  },
+  "renderer.modals.preAuth.proxyTitle": {
+    "defaultMessage": "Proxy authentication required",
+    "description": ""
+  },
+  "renderer.modals.preAuth.secret": {
+    "defaultMessage": "Authentication Secret",
+    "description": ""
+  },
+  "renderer.modals.preAuth.serverMessage": {
+    "defaultMessage": "The server at {url} requires additional authentication before you can proceed.",
+    "description": ""
+  },
+  "renderer.modals.preAuth.serverTitle": {
+    "defaultMessage": "Server authentication required",
+    "description": ""
+  },
+  "renderer.modals.preAuth.title": {
+    "defaultMessage": "Server authentication required",
+    "description": ""
+  },
+  "renderer.time.hours": {
+    "defaultMessage": "hours",
+    "description": ""
+  },
+  "renderer.time.mins": {
+    "defaultMessage": "mins",
+    "description": ""
+  },
+  "renderer.time.sec": {
+    "defaultMessage": "sec",
+    "description": ""
+  },
+  "shortcuts.generic.alt": {
+    "defaultMessage": "Alt",
+    "description": "Name of the Alt key, shown as part of a keyboard shortcut in a tooltip, such as \"Alt + Left\". Use the label printed on the key on keyboards in this language."
+  },
+  "shortcuts.generic.ctrl": {
+    "defaultMessage": "Ctrl",
+    "description": "Name of the Control key, shown as part of a keyboard shortcut in a tooltip, such as \"Ctrl + Tab\". Use the label printed on the key on keyboards in this language."
+  },
+  "shortcuts.generic.shift": {
+    "defaultMessage": "Shift",
+    "description": "Name of the Shift key, shown as part of a keyboard shortcut in a tooltip, such as \"Ctrl + Shift + Tab\". Use the label printed on the key on keyboards in this language."
+  }
+}
