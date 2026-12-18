@@ -9,7 +9,6 @@ import type {DiagnosticsReport} from 'types/diagnostics';
 
 import DiagnosticsStep from './DiagnosticStep';
 import Step0 from './steps/step0.logLevel';
-import Step1 from './steps/step1.internetConnection';
 import Step10 from './steps/step10.crashReports';
 import Step11 from './steps/step11.auth';
 import Step2 from './steps/step2.configValidation';
@@ -23,7 +22,6 @@ import Step9 from './steps/step9.config';
 
 const SORTED_STEPS: DiagnosticsStep[] = [
     Step0,
-    Step1,
     Step2,
     Step3,
     Step4,

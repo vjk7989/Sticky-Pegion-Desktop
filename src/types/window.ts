@@ -22,6 +22,7 @@ declare global {
         };
         process: {
             platform: NodeJS.Platform;
+            windowsStore: boolean;
             env: {
                 user?: string;
                 username?: string;

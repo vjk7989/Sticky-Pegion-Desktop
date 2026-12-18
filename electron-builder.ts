@@ -201,12 +201,7 @@ const config = {
             },
         ],
         signExts: ['.dll', '.node'],
-        azureSignOptions: process.env.AZURE_CLIENT_ID ? {
-            certificateProfileName: 'mattermost-desktop-app',
-            codeSigningAccountName: 'DesktopAppCodeSigning',
-            endpoint: 'https://eus.codesigning.azure.net',
-            publisherName: 'CN="Mattermost, Inc.", O="Mattermost, Inc.", L=Palo Alto, S=California, C=US',
-        } : null,
+        azureSignOptions: null,
     },
     msi: {
         additionalWixArgs: ['-ext', 'WixUtilExtension'],

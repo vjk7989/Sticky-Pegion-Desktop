@@ -135,6 +135,7 @@ console.log('Preload initialized');
 
 contextBridge.exposeInMainWorld('process', {
     platform: process.platform,
+    windowsStore: Boolean(process.windowsStore),
     env: {
         user: process.env.USER,
         username: process.env.USERNAME,

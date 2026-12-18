@@ -4,10 +4,10 @@
   "version": "6.5.0-develop.1",
   "description": "Mattermost",
   "main": "dist/index.js",
-  "author": "Mattermost, Inc. <feedback@mattermost.com>",
+  "author": "Sticky Pigeon <feedback@stickypigeon.example>",
   "license": "Apache-2.0",
   "desktopName": "com.Mattermost.Desktop",
-  "homepage": "https://mattermost.com",
+  "homepage": "https://github.com/stickypigeon/sticky-pigeon-desktop",
   "engines": {
     "node": ">=24.0.0"
   },

@@ -31,7 +31,11 @@ const UpdateAvailable = ({item, appName, activeItem}: OwnProps) => {
         e?.preventDefault?.();
 
         if (platform === 'win32') {
-            window.desktop.openWindowsStore();
+            if (window.process.windowsStore) {
+                window.desktop.openWindowsStore();
+            } else {
+                window.desktop.downloadUpdateManually();
+            }
         } else if (platform === 'darwin') {
             if (isMacAppStore) {
                 window.desktop.openMacAppStore();
@@ -55,10 +59,18 @@ const UpdateAvailable = ({item, appName, activeItem}: OwnProps) => {
 
     const getMainButtonText = () => {
         if (platform === 'win32') {
+            if (window.process.windowsStore) {
+                return (
+                    <FormattedMessage
+                        id='renderer.downloadsDropdown.Update.OpenWindowsStore'
+                        defaultMessage='Open Windows Store'
+                    />
+                );
+            }
             return (
                 <FormattedMessage
-                    id='renderer.downloadsDropdown.Update.OpenWindowsStore'
-                    defaultMessage='Open Windows Store'
+                    id='renderer.downloadsDropdown.Update.DownloadUpdate'
+                    defaultMessage='Download update'
                 />
             );
         }
